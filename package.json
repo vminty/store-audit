@@ -1,0 +1,10 @@
+{
+  "name": "store-audit",
+  "version": "0.1.0",
+  "description": "Command-line audit for online store pages: SEO basics, speed signals and mobile readiness, as a ranked Markdown report.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "store-audit": "src/cli.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}
